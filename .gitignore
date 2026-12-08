@@ -1,0 +1,18 @@
+# macOS junk
+.DS_Store
+
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw datasets & local secrets
+*.csv
+*.zip
+.env
+kaggle.json
